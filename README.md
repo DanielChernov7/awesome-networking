@@ -215,6 +215,7 @@ An [awesome list](https://github.com/sindresorhus/awesome) of resources to desig
 - [MoonProxy](https://github.com/MoonProxyHQ/moonproxy-desktop) - Open-source cross-platform GUI desktop client for FRP (fast reverse proxy), enabling NAT traversal without touching the command line.
 - [net-benchmark](https://github.com/net-benchmark/net-benchmark) - DNS/HTTP/SSL benchmarking and diagnostics CLI.
 - [netshoot](https://github.com/nicolaka/netshoot) - a Docker + Kubernetes network trouble-shooting swiss-army container.
+- [NoctHost Looking Glass](https://nocthost.com/looking-glass) - Free online BGP, ping, traceroute, and MTR diagnostic tool for inspecting network routing and latency from European PoPs (AS218109).
 - [NsLookup.io](https://www.nslookup.io) - Simple service that shows all DNS records for a domain name.
 - [ops_tcpdump_handler](https://github.com/cerner/ops_tcpdump_handler) - Chef Cookbook to test network connectivity .
 - [prt](https://github.com/rekurt/prt) - Terminal UI for inspecting network connections and identifying the processes using local ports on macOS and Linux.
